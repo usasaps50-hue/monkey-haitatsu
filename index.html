@@ -829,7 +829,7 @@ let selA=0;
 /* ---------- 保存（星・バナナ・帽子・自作コース） ---------- */
 const LS={pre:'',raw(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},rawSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},
   get(k,d){return this.raw(this.pre+k,d)},put(k,v){this.rawSet(this.pre+k,v)},set(k,v){this.put(k,v);Acc.touch()}};      // pre=ログイン中は名前ごとに分ける
-const ACC_ON=false,BK=['mkBestSolo','mkBestNet','mkBest2'],GOLD_P=300;
+const ACC_ON=/github\.io$|^localhost$/.test(location.hostname),BK=['mkBestSolo','mkBestNet','mkBest2'],GOLD_P=300;
 const PAR=[240,300,330,390,300,330,420];                      // 星3つめの目標タイム（秒）
 let stars,wallet,gold,goldOn,mine_,look;
 const HATS=['配達帽','麦わら帽子','バナナの皮','紙ロール','シルクハット','カウボーイ','なべ','ひよこ','かつら','王冠'],BAGS=['なし','肩かけかばん','リュック','マント','こうら','天使の羽','ロケット'];   // ぜんぶ無料
