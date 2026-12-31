@@ -1,0 +1,9 @@
+# モンキー配達
+
+つるを渡り、荷物を投げ合って運ぶ2Dドット絵ゲーム。ボットと2匹、ひとり、友達とオンラインの3モード。
+
+- `index.html` ゲーム本体
+- `supabase.js` 通信ライブラリ（@supabase/supabase-js 2.120.1）
+
+オンラインは Supabase Realtime の Broadcast だけを使う。データベースには何も保存しない。
+`index.html` の中のキーは公開用（publishable key）なので、見えて問題ない。
